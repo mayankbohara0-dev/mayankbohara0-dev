@@ -25,7 +25,7 @@ I'm an **AI & Data Science student** exploring how software can make learning, c
 
 </div>
 
-## ⬡ Featured builds
+## ⬡ Projects
 
 <table>
 <tr>
@@ -33,7 +33,7 @@ I'm an **AI & Data Science student** exploring how software can make learning, c
 
 ### 🧠 [IBM Smart Study Agent](https://github.com/mayankbohara0-dev/ibm-smart-study-agent)
 
-An AI-assisted study workspace for notes, summaries, flashcards, quizzes, and planning.
+AI-assisted study workspace for notes, summaries, flashcards, quizzes, and planning.
 
 </td>
 <td width="50%" valign="top">
@@ -49,16 +49,58 @@ Verifiable legal context for autonomous treasury and payroll on Stellar.
 
 ### 🎮 [FF Arena](https://github.com/mayankbohara0-dev/FF-Arena)
 
-A mobile-first Free Fire tournament platform for players, organizers, results, and payouts.
+Mobile-first platform for Free Fire tournaments, results, and payouts.
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎟️ [Event Management Collage](https://github.com/mayankbohara0-dev/Event-Management-Collage)
 
-A Flutter campus event platform for discovery, registration, QR attendance, and organizer workflows.
+Flutter app for campus event discovery, registration, and QR attendance.
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔁 [Subly](https://github.com/mayankbohara0-dev/Subly)
+
+Cross-platform subscription tracker for renewals and recurring payments.
+
+</td>
+<td width="50%" valign="top">
+
+### 💰 [Stash](https://github.com/mayankbohara0-dev/Stash)
+
+AI-assisted personal finance app with a React Native client and FastAPI backend.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 [Portfolio site](https://github.com/mayankbohara0-dev/mayankbohara0-dev.github.io)
+
+GitHub Pages repository for my portfolio website.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 [Repo Banner](https://github.com/mayankbohara0-dev/repo-banner)
+
+Reusable GitHub profile banner and visual identity asset.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 👤 [Profile README](https://github.com/mayankbohara0-dev/mayankbohara0-dev)
+
+This profile page and project showcase.
+
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -73,15 +115,6 @@ A Flutter campus event platform for discovery, registration, QR attendance, and 
 
 </div>
 
-## ⌁ GitHub activity
-
-<div align="center">
-
-![Mayank's GitHub stats](https://github-readme-stats.vercel.app/api?username=mayankbohara0-dev&show_icons=true&hide_border=true&bg_color=1c1b16&title_color=c8ff35&text_color=f5f4ef&icon_color=c8ff35)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mayankbohara0-dev&layout=compact&hide_border=true&bg_color=1c1b16&title_color=c8ff35&text_color=f5f4ef)
-
-</div>
 
 ## ↗ Find me
 
